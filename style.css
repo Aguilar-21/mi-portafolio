@@ -164,8 +164,17 @@ h2::after {
 }
 
 h3 {
+  margin: 2rem 0 1rem;
+  font-size: 1.25rem;
+}
+
+.tarjeta h4 {
   margin: 0 0 0.4rem;
   font-size: 1.1rem;
+}
+
+.subtitulo-proyectos {
+  margin-top: 1.5rem;
 }
 
 .nota {
@@ -293,6 +302,10 @@ h3 {
 
 .acciones .boton {
   margin-top: 0;
+}
+
+.tarjeta .acciones {
+  margin-top: auto;
 }
 
 /* ============ Pie ============ */
