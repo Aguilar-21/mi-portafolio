@@ -1,6 +1,6 @@
 # Mi portafolio
 
-Portafolio personal de **José Santos Aguilar Cruz**, hecho con HTML y CSS puro
+Portafolio personal de **José Santos Aguilar De La Cruz**, hecho con HTML y CSS puro
 (sin frameworks ni dependencias). Se publica como sitio estático en Vercel.
 
 ## Archivos
