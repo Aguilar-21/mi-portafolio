@@ -278,6 +278,12 @@ h3 {
   color: #ffffff;
 }
 
+.boton-deshabilitado {
+  color: var(--color-texto-suave);
+  background: #f1f5f9;
+  cursor: not-allowed;
+}
+
 .acciones {
   display: flex;
   flex-wrap: wrap;
@@ -312,10 +318,9 @@ h3 {
     padding: 2.5rem 0;
   }
 
-  .avatar {
+  .avatar-imagen {
     width: 108px;
     height: 108px;
-    font-size: 2.2rem;
   }
 }
 
